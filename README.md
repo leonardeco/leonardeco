@@ -53,6 +53,29 @@
       <code>Next.js 15</code> <code>Prisma</code> <code>Neon</code> <code>TypeScript</code>
     </td>
   </tr>
+  <tr>
+    <td width="34%" valign="top">
+      <strong>🍴 <a href="https://github.com/leonardeco/reservayabackend">ReservaYa</a></strong>
+      — <a href="https://reservayaok.netlify.app">demo</a> · <a href="https://reservaya-api-07i6.onrender.com/api/v1/docs">API</a>
+      <code>🧪 Beta</code> <code>equipo</code><br/><br/>
+      Reservas de restaurantes con asignación de mesa y panel del administrador. Backend con <strong>105 pruebas (99,8 % de cobertura)</strong>, CI en GitHub Actions, colección Postman y una auditoría de seguridad con sus hallazgos corregidos.<br/><br/>
+      <code>FastAPI</code> <code>SQLAlchemy</code> <code>PostgreSQL</code> <code>Angular</code>
+    </td>
+    <td width="33%" valign="top">
+      <strong>⚡ <a href="https://github.com/leonardeco/BOT-IQ">BOT-IQ Pro</a></strong>
+      — <a href="https://bot-iq-beta.vercel.app">demo</a>
+      <code>🧪 Beta</code><br/><br/>
+      Plataforma multiusuario de trading algorítmico: panel web, motor de ejecución en Python, laboratorio de backtest con velas reales y controles de riesgo. Credenciales cifradas con AES-256-GCM.<br/><br/>
+      <code>Next.js 15</code> <code>Python 3.12</code> <code>Neon</code> <code>TypeScript</code>
+    </td>
+    <td width="33%" valign="top">
+      <strong>💈 <a href="https://github.com/leonardeco/BarberAD">BarberAD</a></strong>
+      — <a href="https://barber-ad.vercel.app">demo</a>
+      <code>🧪 Beta</code><br/><br/>
+      La caja de una barbería en el celular: servicios, equipo, cobro con propina aparte, cierre del día y comisión por barbero.<br/><br/>
+      <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code>
+    </td>
+  </tr>
 </table>
 
 <p>
@@ -94,6 +117,9 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 
 **Calidad y día a día**
 
@@ -102,6 +128,7 @@
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
 ---
@@ -114,19 +141,30 @@
 Preparación para el concurso docente: pase anual con pago real por Wompi, material protegido con enlaces que vencen, quiz con justificación y fuente, simulacros, ClassRoom del curso, cuentas de cortesía y panel de administración. 122 pruebas automatizadas.
 `Astro 5` `TypeScript` `React 19` `Zod` `Neon` `Wompi` `Vercel`
 
-### 🗺️ [Guía Interactiva del Quindío](https://github.com/leonardeco/Guia-Interactivo-Quindio) — [demo](https://guia-interactivo-quindio.vercel.app)
-Los doce municipios del Quindío en el celular: seis guías temáticos, rutas cortas y pasaporte de sellos, en 25 idiomas y lista para instalar.
+### 🗺️ [Guía Interactiva del Quindío](https://github.com/leonardeco/Guia-Interactivo-Quindio)Los doce municipios del Quindío en el celular: seis guías temáticos, rutas cortas y pasaporte de sellos, en 25 idiomas y lista para instalar.
 `TypeScript` `PWA`
 
 ### 🏢 [Lanxa Technology](https://github.com/leonardeco/Lanxa-Technology) — [lanxatechnology.site](https://www.lanxatechnology.site)
 Sitio de mi estudio de software en Armenia: servicios, portafolio y contacto por WhatsApp.
 `Next.js 16` `React 19` `TypeScript` `Tailwind`
 
-### 🌎 [Altaira Group](https://github.com/leonardeco/altaira-group) — [sitio](https://altaira-group.vercel.app) `cliente`
+### 🌎 [Altaira Group](https://github.com/leonardeco/altaira-group) `cliente`
 Sitio para una consultora de ingeniería geográfica y ambiental, con SEO y datos estructurados.
 `Next.js 16` `React 19` `TypeScript`
 
 **🧪 Beta**
+
+### 🍴 [ReservaYa](https://github.com/leonardeco/reservayabackend) — [demo](https://reservayaok.netlify.app) · [API y Swagger](https://reservaya-api-07i6.onrender.com/api/v1/docs) `equipo`
+Reservas de restaurantes con asignación de mesa y panel del administrador, hecho en equipo para Mantenimiento de Software. Contraseñas con PBKDF2, tokens firmados, límite de intentos de login y secretos por variable de entorno. 105 pruebas con 99,8 % de cobertura, CI en GitHub Actions con PostgreSQL, colección Postman de 21 peticiones y una auditoría de seguridad documentada con sus hallazgos corregidos. Frontend en Angular de [Kevin Correal](https://github.com/KevinnC18/ReservaYa).
+`FastAPI` `SQLAlchemy` `Alembic` `PostgreSQL` `Angular` `Render` `Netlify`
+
+### ⚡ [BOT-IQ Pro](https://github.com/leonardeco/BOT-IQ) — [demo](https://bot-iq-beta.vercel.app)
+Plataforma multiusuario de trading algorítmico: panel web en Next.js, motor de ejecución en Python, laboratorio de backtest con velas reales y validación fuera de muestra, controles de riesgo (límite diario, pausa por racha, tope de caída) y credenciales cifradas con AES-256-GCM.
+`Next.js 15` `TypeScript` `Python 3.12` `Neon`
+
+### 💈 [BarberAD](https://github.com/leonardeco/BarberAD) — [demo](https://barber-ad.vercel.app)
+La caja de una barbería en el celular: servicios, equipo, cobro con propina aparte, cierre del día y comisión por barbero. Cada barbero ve solo sus cortes y su comisión.
+`Next.js` `TypeScript` `PostgreSQL`
 
 ### 🏋️ [Pulso Entrenadores](https://github.com/leonardeco/Pulso) — [demo](https://pulso-seven-tau.vercel.app)
 Agenda, clientes, rutinas, alimentación y cobro mensual para entrenadores personales.
@@ -136,7 +174,7 @@ Agenda, clientes, rutinas, alimentación y cobro mensual para entrenadores perso
 Pedidos web, QR de mesa y cocina en tiempo real. Registro, prueba, catálogo, caja y suscripción.
 `Next.js 15` `TypeScript` `Prisma` `Neon`
 
-### 💪 [NEXA Sports Nutrition](https://github.com/leonardeco/NEXA-Sports-Nutrition) — [demo](https://nexa-sports-nutrition-web.vercel.app)
+### 💪 [NEXA Sports Nutrition](https://github.com/leonardeco/NEXA-Sports-Nutrition)
 Tienda de suplementos con pagos por Wompi y asistente de ventas que consulta el catálogo real.
 `Next.js 15` `Prisma` `pgvector` `Wompi`
 
@@ -145,10 +183,6 @@ Radar de señales para MetaTrader 5 con gestión de riesgo en el servidor y back
 `Python` `FastAPI` `WebSockets`
 
 **🚧 En desarrollo**
-
-### 💈 [BarberAD](https://github.com/leonardeco/BarberAD)
-La caja de una barbería en el celular: servicios, equipo, cobro con propina aparte, cierre del día y comisión por barbero.
-`Next.js` `TypeScript` `PostgreSQL`
 
 ### 🌙 [NightTable CO](https://github.com/leonardeco/saas-boilerplate)
 Marketplace de food & nightlife en Colombia con SaaS multi-sede para los locales.
@@ -161,7 +195,6 @@ Rentabilidad gastronómica: KPIs, ingeniería de menú, alertas y asistente IA.
 <details>
 <summary>Más proyectos (e-commerce, salud, APIs Java)</summary>
 
-**[ReservaYa](https://github.com/leonardeco/ReservaYa)** `equipo` — reservas de restaurantes con panel administrativo. `Angular` `Signals`  
 **[BioFit Dashboard](https://github.com/leonardeco/biofit-dashboard)** — bioimpedancia y planes generados con IA. `Next.js 16` `Claude API`  
 **[OptiAgenda](https://github.com/leonardeco/OptiAgenda)** — API REST de citas con JWT, roles y Swagger. `Java 17` `Spring Boot 3` `MySQL`  
 **[Luma](https://github.com/leonardeco/tienda-online)** — tienda de un producto con pedido por WhatsApp. `Next.js`  
